@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.build/
+dist/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+ENV/
+*.coverage
+coverage.xml
+
+# Data caches
+*.cache/
+.cache/
+.tmp/
+
+# Node / Frontend
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnp.*
+.next/
+.nuxt/
+dist/
+build/
+.vite/
+coverage/
+
+# Env files (keep secrets local)
+.env
+.env.*
